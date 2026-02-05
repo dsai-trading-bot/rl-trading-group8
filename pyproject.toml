@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "time-series-forecasting" 
+version = "0.0.1"
+description = ""
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.3",
+    "python-dotenv>=1.2.1",
+    "alpaca-py>=0.43.2",
+    "pyarrow>=22.0.0",
+    "python-dotenv>=1.2.1",
+    "alpaca-py>=0.43.2",
+    "pyarrow>=22.0.0",
+    "scikit-learn>=1.8.0",
+    "statsmodels>=0.14.0",
+    "torch>=2.2",
+    "transformers>=4.0.0",
+    "stable-baselines3[extra]>=2.7.1",
+    "chronos-forecasting>=2.2.0",
+    "optuna>=4.6.0",
+    "pytz>=2025.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
